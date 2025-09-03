@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Prince Soni - Showroom Profile</title>
+  <style>
+    :root{--accent:#0a74da;--muted:#666;--card:#fff;--bg:#f4f6f8;--border:#e2e6ea}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:var(--bg); color:#111}
+    .container{max-width:1100px;margin:28px auto;padding:20px}
+    header{display:flex;gap:20px;align-items:center}
+    .logo{width:84px;height:84px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0a9bdc);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:20px}
+    h1{margin:0;font-size:26px}
+    .sub{color:var(--muted);font-size:14px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px;margin-top:16px}
+
+    .grid{display:grid;gap:16px}
+    .two{grid-template-columns:1fr 320px}
+    .three{grid-template-columns:repeat(3,1fr)}
+
+    /* contact */
+    .contact-list{list-style:none;padding:0;margin:8px 0 0 0}
+    .contact-list li{margin-bottom:6px}
+
+    /* product cards */
+    .products{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:12px}
+    .product{border:1px solid var(--border);background:#fff;border-radius:8px;padding:12px}
+    .product h4{margin:0 0 6px}
+    .specs{font-size:13px;color:var(--muted);line-height:1.5}
+
+    /* employees */
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:10px;border-bottom:1px solid #eee;text-align:left}
+    th{background:#fafafa}
+
+    /* footer */
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media (max-width:880px){.two{grid-template-columns:1fr} .three{grid-template-columns:1fr}}
+
+    /* print-friendly tweaks */
+    @media print{body{background:#fff} .container{box-shadow:none;margin:0;padding:0} header .logo{display:none}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">PS</div>
+      <div>
+        <h1>Prince Soni</h1>
+        <div class="sub">Authorized Laptop Showroom &amp; Retailer — HP | Dell | Lenovo</div>
+        <div style="margin-top:8px;color:var(--muted);font-size:13px">Licensed &amp; Authorized Partner for all listed brands</div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="grid two">
+        <div>
+          <h3 style="margin-top:0">Showroom Details</h3>
+          <p class="sub">Shop No. 12, Tech Plaza Mall, MG Road, Ahmedabad – 380001, Gujarat, India</p>
+          <ul class="contact-list">
+            <li><strong>Phone / WhatsApp:</strong> +91 98765 43210</li>
+            <li><strong>Email:</strong> prince.soni.laptops@example.com</li>
+            <li><strong>Website:</strong> www.princesonilaptops.com</li>
+          </ul>
+
+          <h4 style="margin-top:12px">Other Branches (Dummy)</h4>
+          <ul class="contact-list">
+            <li><strong>Vadodara:</strong> Shop 5, Silver Arcade, Alkapuri — +91 98221 44556</li>
+            <li><strong>Surat:</strong> 2nd Floor, TechHub Center, Ring Road — +91 98980 11223</li>
+            <li><strong>Rajkot:</strong> Unit A3, City Center Mall — +91 94000 22334</li>
+          </ul>
+        </div>
+
+        <aside>
+          <h4 style="margin-top:0">Quick Info</h4>
+          <div style="font-size:14px;color:var(--muted)">Warranty: 1–3 years (brand dependent)</div>
+          <div style="margin-top:10px;font-size:14px;color:var(--muted)">Services: On-site demo · EMI options · Student discounts · Trade-in available</div>
+
+          <h4 style="margin-top:12px">Store Hours</h4>
+          <div class="sub">Mon–Sat: 10:30 AM – 8:00 PM<br>Sun: 11:00 AM – 6:00 PM</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3 style="margin-top:0">Employee Information</h3>
+      <table>
+        <thead>
+          <tr><th>Name</th><th>Role</th><th>Experience</th><th>Specialization</th><th>Contact</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Mr. Rajesh Patel</td><td>Showroom Manager</td><td>10+ years</td><td>Dell &amp; Lenovo sales</td><td>rajesh.patel@example.com</td></tr>
+          <tr><td>Ms. Neha Sharma</td><td>Sales Executive</td><td>5 years</td><td>HP Pavilion &amp; Envy</td><td>neha.sharma@example.com</td></tr>
+          <tr><td>Mr. Karan Mehta</td><td>Technical Support Engineer</td><td>7 years</td><td>Hardware &amp; Troubleshooting</td><td>karan.mehta@example.com</td></tr>
+          <tr><td>Ms. Priya Nair</td><td>Customer Relationship Officer</td><td>4 years</td><td>After-sales &amp; Warranty</td><td>priya.nair@example.com</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h3 style="margin-top:0">Laptop Catalog</h3>
+
+      <h4 style="margin-bottom:6px">HP</h4>
+      <div class="products">
+        <div class="product">
+          <h4>HP Pavilion 15</h4>
+          <div class="specs">Intel Core i5 12th Gen · 16 GB DDR4 · 512 GB SSD · 15.6" FHD IPS · Windows 11 Home · Intel Iris Xe</div>
+        </div>
+        <div class="product">
+          <h4>HP Envy x360 (2-in-1)</h4>
+          <div class="specs">AMD Ryzen 7 5800U · 16 GB DDR4 · 1 TB SSD · 14" Touchscreen FHD · Windows 11 Pro · AMD Radeon</div>
+        </div>
+      </div>
+
+      <h4 style="margin-top:12px;margin-bottom:6px">Dell</h4>
+      <div class="products">
+        <div class="product">
+          <h4>Dell Inspiron 14</h4>
+          <div class="specs">Intel Core i3 11th Gen · 8 GB DDR4 · 256 GB SSD · 14" FHD · Windows 11 Home · Intel UHD</div>
+        </div>
+        <div class="product">
+          <h4>Dell XPS 15</h4>
+          <div class="specs">Intel Core i7 13th Gen · 16 GB DDR5 · 1 TB SSD · 15.6" OLED 3.5K · Windows 11 Pro · NVIDIA GeForce RTX 3050</div>
+        </div>
+      </div>
+
+      <h4 style="margin-top:12px;margin-bottom:6px">Lenovo</h4>
+      <div class="products">
+        <div class="product">
+          <h4>Lenovo IdeaPad Slim 3</h4>
+          <div class="specs">AMD Ryzen 5 5500U · 8 GB DDR4 · 512 GB SSD · 15.6" FHD · Windows 11 Home · AMD Radeon</div>
+        </div>
+        <div class="product">
+          <h4>Lenovo ThinkPad X1 Carbon (Gen 11)</h4>
+          <div class="specs">Intel Core i7 13th Gen · 16 GB LPDDR5 · 1 TB SSD · 14" 2.8K OLED · Windows 11 Pro · Intel Iris Xe</div>
+        </div>
+      </div>
+
+      <div style="margin-top:12px;color:var(--muted);font-size:13px">Note: Configurations listed are exemplary/dummy — update with real SKUs &amp; prices before publishing.</div>
+    </section>
+
+    <section class="card">
+      <h3 style="margin-top:0">Notes &amp; Policies</h3>
+      <ul>
+        <li>All products are genuine and sold with manufacturer warranty.</li>
+        <li>EMI &amp; financing offered through partner banks; subject to approval.</li>
+        <li>Trade-in and corporate discount programs available — contact us for details.</li>
+      </ul>
+    </section>
+
+    <footer>
+      © Prince Soni — Authorized Dealer • For demo purposes this file uses dummy contact &amp; branch details.
+    </footer>
+
+  </div>
+</body>
+</html>
